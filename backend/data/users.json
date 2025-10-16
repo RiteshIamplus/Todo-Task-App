@@ -1,0 +1,26 @@
+{
+  "kminchelle": {
+    "id": "1",
+    "username": "kminchelle",
+    "email": "kminchelle@example.com",
+    "firstName": "Kminchelle",
+    "lastName": "User",
+    "password": "0lelplR"
+  },
+  "emilys": {
+    "id": "2",
+    "username": "emilys",
+    "email": "emilys@example.com",
+    "firstName": "Emilys",
+    "lastName": "User",
+    "password": "emilyspass"
+  },
+  "atuny0": {
+    "id": "3",
+    "username": "atuny0",
+    "email": "atuny0@example.com",
+    "firstName": "Atuny0",
+    "lastName": "User",
+    "password": "9uQFF1Lh"
+  }
+}
